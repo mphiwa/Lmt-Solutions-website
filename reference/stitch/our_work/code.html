@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "tertiary": "#000000",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#c0c6db",
+                    "secondary": "#1b6b4f",
+                    "on-secondary-fixed-variant": "#00513a",
+                    "on-primary-container": "#7d8497",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#a6f2cf",
+                    "on-tertiary-fixed": "#001d35",
+                    "on-surface": "#191c1d",
+                    "on-secondary-fixed": "#002115",
+                    "surface": "#f8f9fa",
+                    "on-primary-fixed-variant": "#404758",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed": "#d0e4ff",
+                    "on-tertiary-fixed-variant": "#03497a",
+                    "surface-container-high": "#e7e8e9",
+                    "on-surface-variant": "#45464c",
+                    "surface-container": "#edeeef",
+                    "inverse-surface": "#2e3132",
+                    "primary-container": "#141b2b",
+                    "tertiary-container": "#001d35",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary": "#000000",
+                    "outline": "#76777d",
+                    "on-primary-fixed": "#141b2b",
+                    "on-secondary-container": "#247155",
+                    "on-background": "#191c1d",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f0f1f2",
+                    "secondary-fixed": "#a6f2cf",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f8f9fa",
+                    "primary-fixed": "#dce2f7",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#575e70",
+                    "primary-fixed-dim": "#c0c6db",
+                    "surface-dim": "#d9dadb",
+                    "surface-container-low": "#f3f4f5",
+                    "secondary-fixed-dim": "#8bd6b4",
+                    "on-tertiary-container": "#5587bc",
+                    "surface-bright": "#f8f9fa",
+                    "tertiary-fixed-dim": "#9ccaff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "md": "24px",
+                    "lg": "48px",
+                    "sm": "16px",
+                    "xs": "8px",
+                    "base": "4px",
+                    "container-max": "1200px",
+                    "gutter": "20px"
+            },
+            "fontFamily": {
+                    "display": ["Plus Jakarta Sans"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .portfolio-card:hover .hover-reveal {
+            opacity: 1;
+        }
+        .tonal-layer {
+            background-color: rgba(17, 24, 39, 0.03);
+            border: 1px solid rgba(17, 24, 39, 0.08);
+        }
+        .active-nav-link {
+            position: relative;
+        }
+        .active-nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #1b6b4f;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background">
+<!-- TopAppBar -->
+<header class="bg-white/90 dark:bg-slate-950/90 backdrop-blur-md fixed top-0 w-full z-50 shadow-sm border-b border-slate-200/40 dark:border-slate-800/40">
+<nav class="flex justify-between items-center w-full px-6 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" data-icon="storefront">storefront</span>
+<span class="text-lg font-extrabold text-slate-900 dark:text-slate-50 tracking-tighter">LMT Solutions</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight hover:text-emerald-500 transition-colors" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight hover:text-emerald-500 transition-colors" href="#">Services</a>
+<a class="text-emerald-600 dark:text-emerald-400 font-['Plus_Jakarta_Sans'] text-sm font-bold tracking-tight active-nav-link" href="#">Work</a>
+<a class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight hover:text-emerald-500 transition-colors" href="#">Pricing</a>
+<a class="text-slate-600 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight hover:text-emerald-500 transition-colors" href="#">About</a>
+</div>
+<button class="bg-primary-container text-white px-5 py-2 rounded-lg font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight active:scale-95 transition-transform duration-200">
+                Get a Quote
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-xl">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 mb-xl">
+<div class="max-w-3xl">
+<span class="text-secondary font-label-sm uppercase tracking-widest mb-4 block">Our Portfolio</span>
+<h1 class="font-display text-display text-primary mb-6">Creative Excellence <br/>Executed Locally.</h1>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                    We partner with ambitious South African brands to build digital products and visual identities that resonate. Explore our selection of recent projects from Polokwane and beyond.
+                </p>
+</div>
+</section>
+<!-- Featured Case Studies (Asymmetric Layout) -->
+<section class="max-w-7xl mx-auto px-6 mb-xl">
+<h2 class="font-h1 text-h1 text-primary mb-lg">Featured Case Studies</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg">
+<!-- HairHub - Web Design -->
+<div class="md:col-span-7 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-white border border-slate-200/60 shadow-sm transition-all duration-300 hover:shadow-md">
+<img alt="HairHub Booking Platform UI" class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern minimalist hair salon booking interface on a clean mobile screen showing appointment schedules and stylist profiles in soft mint tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe1--9BuggEgywFjVDTCJOUsh1B-GpbyYeMSqC_g4fet2egULxmm7Q8bwb4NOOnrL_7Qtt6K_oui-yFICSzEPSajvjNfPCbGYZoAWcFHBMn7rLrVxk0Y5uGLE2fR0tZu-fQrP9sbxT5FzNxkZ_O9a3xnOvE-D6_WbZJO68Lvl1-_gcqKCkNqZlVaq6RwRNCRy6Jni1TaQaR9wvY7VBw2qN-vQNz0-bANfKOvUlLBAvDGWZU8soSiJdx5Bi3gyk2PIxcqU4J5U6kVE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg text-white">
+<span class="font-label-sm bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full w-fit mb-4">Website Design</span>
+<h3 class="font-h1 text-h1">HairHub</h3>
+<p class="font-body-md opacity-90 mt-2">A comprehensive booking and management platform for high-end salons.</p>
+</div>
+</div>
+</div>
+<!-- ILFA - Branding & Web -->
+<div class="md:col-span-5 group cursor-pointer pt-lg md:pt-0">
+<div class="relative overflow-hidden rounded-xl bg-white border border-slate-200/60 shadow-sm transition-all duration-300 hover:shadow-md">
+<img alt="ILFA Football League Identity" class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Bold athletic branding for a football league with dynamic action shots and vibrant green and navy graphic design elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEqsSqGyYUkVzuhBZMXOnj8b_fIdbCNdr1QS7ioNeobIg1vNIWXUcElu0GLu6LKUe4JCebQoL222HYSAzjTnC9YBZ83fGGC6rkqVz-GrlYqkcLy6qqZOkTJ0lcZdw1LGRhpy6BnEbOmmyoCWNtMjIgJZoprKsnMkQSQkqC2w0dmdOOXKLuOKdhNtudtwZS-33n1tcFYswpHZzsrff2ZuafbDSRQoNsf1S-ptl6MJ_m7CplelvUKM8KSFQHwQzGoLGfgU_PYfpP1xc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg text-white">
+<span class="font-label-sm bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full w-fit mb-4">Graphic Design</span>
+<h3 class="font-h1 text-h1">ILFA</h3>
+<p class="font-body-md opacity-90 mt-2">Rebranding the future of local professional football leagues.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Projects -->
+<section class="max-w-7xl mx-auto px-6 mb-xl">
+<div class="flex justify-between items-end mb-lg">
+<h2 class="font-h1 text-h1 text-primary">Selected Projects</h2>
+<div class="flex gap-2">
+<button class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full font-label-sm">All Work</button>
+<button class="px-4 py-2 hover:bg-slate-100 rounded-full font-label-sm transition-colors">Web</button>
+<button class="px-4 py-2 hover:bg-slate-100 rounded-full font-label-sm transition-colors">Design</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Umberto -->
+<div class="group">
+<div class="bg-white rounded-xl border border-slate-200/60 p-base overflow-hidden">
+<div class="relative overflow-hidden rounded-lg aspect-square mb-sm">
+<img alt="Umberto Restaurant" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant restaurant interior with warm lighting and artisanal menu design laid out on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-W87RrbrP2Zad0YaSQ9wqgG-1aMYwTGb8yJggppxq_qr19ja9zLkWt624FTBBktYs2XWdxXbY4Ri0vp5vdCRjLhoewEN9W0PCAWhbO0kulJNXYS1x7uALq-pbDoPTAkW6VEnGAgqVKxWec-cKp3Z--wRtZScNyY2ytJZUfWbcmriDWCVADq3ktUk59BM845d-XkE2fcFzCt51ddd6MU_l20EuzolKWWLmmMva9jjIW9auHoF4WJQOw4xRo4UIUkYMnjvnTpCpfCg"/>
+</div>
+<div class="px-sm pb-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] uppercase font-bold text-secondary tracking-widest">Graphic Design</span>
+</div>
+<h4 class="font-h2 text-primary">Umberto</h4>
+<p class="text-on-surface-variant text-sm mt-1">Identity &amp; Editorial Design</p>
+</div>
+</div>
+</div>
+<!-- Jumpin' Joy -->
+<div class="group">
+<div class="bg-white rounded-xl border border-slate-200/60 p-base overflow-hidden">
+<div class="relative overflow-hidden rounded-lg aspect-square mb-sm">
+<img alt="Jumpin Joy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Playful children's lifestyle photography with bright colors and creative graphic overlays for an e-commerce site" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChKHYxM0sSrGyi74bO42_yntR-_i_ybcWFR9AcwNfzbcMGH3iMia1TjZb0AZB-PPQrozVg116FJrTRG52awerbZefspu7dDfjX3NPNlbrvWw6k5S3G1MCgEqyqAUfymuQWNa6AvxQ3PDOBCLER1Vcjry28Mey2_qrBqlSmFJQRceLhu3QuFlLkOO8Q_ls0uhLtM712XWHi_ej9YlKMslPipY5he4HqKdOFmgl5ZpjDrRjRiJ-3NS2DwgEnT56_yTTkDY8ygPdHZPM"/>
+</div>
+<div class="px-sm pb-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] uppercase font-bold text-secondary tracking-widest">Website Design</span>
+</div>
+<h4 class="font-h2 text-primary">Jumpin' Joy</h4>
+<p class="text-on-surface-variant text-sm mt-1">E-commerce Experience</p>
+</div>
+</div>
+</div>
+<!-- Occreamed Medical -->
+<div class="group">
+<div class="bg-white rounded-xl border border-slate-200/60 p-base overflow-hidden">
+<div class="relative overflow-hidden rounded-lg aspect-square mb-sm">
+<img alt="Occreamed Medical" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional clean medical equipment and branding with a clinical yet approachable blue and white color scheme" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwACL1Zb3g9JQBfP8c3gs_uPaTCcTSACn1X844P6nodRcj_D95l61IzvdvCGxiFmTMVwRRnu3ojfXEwHarVez1938z-Fq8brBBtJul6IU5C8qFQQqz92U7z9mgKPnDOooX6SAWCdPcnZytL4Cmef1eyxrmwgWX4Rri54fQZRZZ0q8wn7GWNgIbCFiR0wTDB1DChd-JIJycQGKLhWjkDJwCNKHnVkA_xd5JepnoDMfP3fUxTaR_u_NUJnX_XIWbIaFaNbD_1SG3axE"/>
+</div>
+<div class="px-sm pb-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] uppercase font-bold text-secondary tracking-widest">Website Design</span>
+</div>
+<h4 class="font-h2 text-primary">Occreamed Medical</h4>
+<p class="text-on-surface-variant text-sm mt-1">Corporate Web Solution</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Local Execution Section -->
+<section class="bg-primary-container text-white py-xl">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-xl items-center">
+<div>
+<h2 class="font-display text-h1 mb-6">Built in Polokwane. <br/>Designed for the World.</h2>
+<p class="font-body-lg text-slate-300 mb-8">
+                        We don't just build websites; we build partnerships. Being local means we're here when you need us, understanding the unique nuances of the South African market while applying global design standards.
+                    </p>
+<div class="grid grid-cols-2 gap-md">
+<div class="border-l-2 border-secondary pl-md">
+<div class="text-h1 font-display">50+</div>
+<div class="text-label-sm text-slate-400 uppercase">Projects Delivered</div>
+</div>
+<div class="border-l-2 border-secondary pl-md">
+<div class="text-h1 font-display">100%</div>
+<div class="text-label-sm text-slate-400 uppercase">Client Retention</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<img alt="LMT Studio" class="rounded-xl shadow-2xl" data-alt="Professional airy office space with designers working on large monitors showing creative layouts and branding elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5CP2El5UljyDynLsIe2s0ZtJxgHJvH8b34nSMKRWGAwODwB7ZSd9K94igOJ45qTkpGp5RCXZrppIc_yuVEpAuUkucg_BEEYtCnJvmCHYu8VHv8p1g5xmRoVYWOFuTZMdRdYawFENuGVk4eX2rEBawIQyKWsq9HOlUSqvQvo6oGqEYv-vMmEW5PasZ6WvL9IAZiItNHIxsKRbXlGPbA4twa-7dngmQMo6ecigovHPRY39bEJLjlNTR_9aqj7GkFRYgWNJ8t42_QOA"/>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-7xl mx-auto px-6 py-xl text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="font-display text-h1 text-primary mb-6">Ready to start your project?</h2>
+<p class="font-body-md text-on-surface-variant mb-lg">
+                    Let's discuss how we can bring your vision to life with professional creative execution.
+                </p>
+<div class="flex flex-col sm:flex-row gap-sm justify-center">
+<button class="bg-primary text-white px-8 py-4 rounded-lg font-bold active:scale-95 transition-transform">Start a Project</button>
+<button class="border border-outline px-8 py-4 rounded-lg font-bold hover:bg-slate-50 active:scale-95 transition-transform">View Pricing</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col items-center gap-6 px-6 text-center max-w-7xl mx-auto">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" data-icon="storefront">storefront</span>
+<span class="font-bold text-slate-900 dark:text-slate-50">LMT Solutions</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-4">
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">WhatsApp</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+</div>
+<p class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400">
+                © 2024 LMT Solutions. Creative Excellence in Polokwane.
+            </p>
+</div>
+</footer>
+</body></html>

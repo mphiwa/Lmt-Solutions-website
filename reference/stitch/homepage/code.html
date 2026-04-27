@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LMT Solutions | Graphic Design &amp; Website Solutions Polokwane</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "tertiary": "#000000",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#c0c6db",
+                    "secondary": "#1b6b4f",
+                    "on-secondary-fixed-variant": "#00513a",
+                    "on-primary-container": "#7d8497",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#a6f2cf",
+                    "on-tertiary-fixed": "#001d35",
+                    "on-surface": "#191c1d",
+                    "on-secondary-fixed": "#002115",
+                    "surface": "#f8f9fa",
+                    "on-primary-fixed-variant": "#404758",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed": "#d0e4ff",
+                    "on-tertiary-fixed-variant": "#03497a",
+                    "surface-container-high": "#e7e8e9",
+                    "on-surface-variant": "#45464c",
+                    "surface-container": "#edeeef",
+                    "inverse-surface": "#2e3132",
+                    "primary-container": "#141b2b",
+                    "tertiary-container": "#001d35",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary": "#000000",
+                    "outline": "#76777d",
+                    "on-primary-fixed": "#141b2b",
+                    "on-secondary-container": "#247155",
+                    "on-background": "#191c1d",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f0f1f2",
+                    "secondary-fixed": "#a6f2cf",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f8f9fa",
+                    "primary-fixed": "#dce2f7",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#575e70",
+                    "primary-fixed-dim": "#c0c6db",
+                    "surface-dim": "#d9dadb",
+                    "surface-container-low": "#f3f4f5",
+                    "secondary-fixed-dim": "#8bd6b4",
+                    "on-tertiary-container": "#5587bc",
+                    "surface-bright": "#f8f9fa",
+                    "tertiary-fixed-dim": "#9ccaff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "md": "24px",
+                    "lg": "48px",
+                    "sm": "16px",
+                    "xs": "8px",
+                    "base": "4px",
+                    "container-max": "1200px",
+                    "gutter": "20px"
+            },
+            "fontFamily": {
+                    "display": ["Plus Jakarta Sans"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8f9fa;
+        }
+        .tonal-layer {
+            border: 1px solid rgba(20, 27, 43, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/40 dark:border-slate-800/40 shadow-sm">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-900" data-icon="storefront">storefront</span>
+<span class="text-lg font-extrabold text-slate-900 tracking-tighter">LMT Solutions</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-emerald-600 font-bold font-['Plus_Jakarta_Sans'] text-sm tracking-tight transition-colors" href="#">Home</a>
+<a class="text-slate-600 hover:text-emerald-500 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight transition-colors" href="#">Services</a>
+<a class="text-slate-600 hover:text-emerald-500 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight transition-colors" href="#">Work</a>
+<a class="text-slate-600 hover:text-emerald-500 font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight transition-colors" href="#">Pricing</a>
+</nav>
+<button class="bg-primary-container text-white px-5 py-2 rounded-full font-['Plus_Jakarta_Sans'] text-sm font-semibold tracking-tight active:scale-95 transition-transform duration-200">
+                Get a Quote
+            </button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="pt-32 pb-xl px-6">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-lg">
+<div class="lg:w-1/2 space-y-md">
+<div class="inline-flex items-center gap-2 bg-secondary-container/30 text-secondary px-3 py-1 rounded-full text-label-sm font-semibold">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                    Polokwane's Creative Partner
+                </div>
+<h1 class="font-display text-display text-primary leading-tight">
+                    Affordable Graphic Design &amp; Website Solutions for <span class="text-secondary">Polokwane Businesses</span>
+</h1>
+<p class="text-body-lg text-on-surface-variant max-w-xl">
+                    Empowering local growth through practical creative excellence. We help Limpopo businesses stand out with professional branding and high-performance websites.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary-container text-white px-8 py-4 rounded-xl font-display text-body-md font-bold hover:shadow-lg active:scale-95 transition-all">
+                        Get a Quote
+                    </button>
+<button class="border-2 border-primary-container text-primary-container px-8 py-4 rounded-xl font-display text-body-md font-bold flex items-center gap-2 hover:bg-primary-container/5 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Chat on WhatsApp
+                    </button>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl tonal-layer">
+<img alt="Creative Office Setup" class="w-full h-full object-cover" data-alt="Modern minimalist office space in Polokwane with clean desks, designer monitors, and soft afternoon light through large windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdXuKKulsJouYK7AhYbXpfwyxbry-GoI5WOzaIATOqN6W6AIOJa8hA27IIXjrAe_zwr87PxDn6DViiI6_znfWzbgI6ZmVMqelTTn7FlaHwWRMzdyPTgm3hj6k6OcTtBSPLZ_-OVfv-4wsh34JfG0sEMKULjb9Mdxqqa9JuUMGnH66K0LKN54zZpMwoWCHlsO9xJRU6E21TfMTgx0eZgjFaUUHIaS4dQICFRXCEN0lwYW4xHC3ignpZSTxtCIEzvUUtX5L63E9LvHI"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-outline-variant/30 flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<p class="font-display font-bold text-primary">50+ Local Clients</p>
+<p class="text-label-sm text-on-surface-variant">Growing together since 2021</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Overview -->
+<section class="py-xl bg-surface-container-low px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-lg space-y-base">
+<h2 class="font-h1 text-h1 text-primary">Tailored Creative Services</h2>
+<p class="text-body-md text-on-surface-variant">Strategic solutions designed for the South African market.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Branding Card -->
+<div class="bg-white p-8 rounded-xl tonal-layer hover:border-secondary transition-colors group">
+<div class="w-14 h-14 bg-primary-container/5 rounded-lg flex items-center justify-center text-primary-container mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Professional Branding</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Logo design, brand identity, and marketing materials that command attention and build trust.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">Logos</span>
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">Business Cards</span>
+</div>
+</div>
+<!-- Websites Card -->
+<div class="bg-white p-8 rounded-xl tonal-layer hover:border-secondary transition-colors group">
+<div class="w-14 h-14 bg-primary-container/5 rounded-lg flex items-center justify-center text-primary-container mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="devices">devices</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Modern Websites</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Responsive, fast-loading websites optimized for local SEO to get your business found on Google.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">E-Commerce</span>
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">SEO</span>
+</div>
+</div>
+<!-- Packages Card -->
+<div class="bg-white p-8 rounded-xl tonal-layer hover:border-secondary transition-colors group">
+<div class="w-14 h-14 bg-primary-container/5 rounded-lg flex items-center justify-center text-primary-container mb-6 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Combined Packages</h3>
+<p class="text-body-md text-on-surface-variant mb-6">The ultimate startup bundle including everything you need to launch your brand online in 14 days.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">Full Identity</span>
+<span class="bg-secondary-container/20 text-primary-container px-3 py-1 rounded-full text-xs font-semibold">Web Design</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Proof -->
+<section class="py-xl px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-h1 text-h1 text-primary">Our Recent Work</h2>
+<p class="text-body-md text-on-surface-variant">Real results for local businesses.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-1 group">
+                    View Portfolio <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<!-- HairHub -->
+<div class="group cursor-pointer">
+<div class="aspect-[16/9] rounded-2xl overflow-hidden mb-6 tonal-layer">
+<img alt="HairHub Branding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Chic salon interior branding with elegant typography and gold accents for a premium Polokwane hair studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Vwh01ykQUGnwYgJtb-Xvex_qp7XZnoO8U1QnyyANDj5UT2nrVUliFRzm_fmc6vA92T-a8l-nejUYNoET7G_Buf5qfGzCa3GwZIceaRztNGmcPm1wTSAz03HT1HCM8iq95NH3d2surtIip7R1_S1PwVl5N24cEo9caO4JGIOR2uv28hHwKtPai2AXN-4N4RYqixNjvJ28EgcL1R7J9kY3nZyb7OqjLrvoE5QrC2waIkbEkXw445Fs8mUb8Prr7nytf-yr-VMBIhE"/>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-secondary-container/20 text-secondary text-[10px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded">Branding &amp; Web</span>
+</div>
+<h3 class="font-h2 text-h2 group-hover:text-secondary transition-colors">HairHub Polokwane</h3>
+<p class="text-body-md text-on-surface-variant">Complete visual identity and booking platform for Limpopo's premier hair destination.</p>
+</div>
+<!-- ILFA -->
+<div class="group cursor-pointer">
+<div class="aspect-[16/9] rounded-2xl overflow-hidden mb-6 tonal-layer">
+<img alt="ILFA Academy Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Clean educational institution website dashboard on a tablet showing courses and student progress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyiXzwtqklWYA2a18E-fjaTHI4cpXWrVJ2tGik9rGqNbEA55NjgYZueDvUYahdMMajNbIh4IWlvD8N7xv-Eou7pg3UMHbv5VcERfUHXehiG4cJxlWjVbg_xOaF_TT1GzyT6xzS-rKs_2sez2t9OnMQZIHK1E_RLa83GGxkpzkWXqVELk5zCblkV7ibKTf1OWIhcsf6W8Uy18ahpNDthQzEAFZSbu3rphQ8eusYFcEdEnpKBHUlwrbGfnXeExnwNY028OVCLpVnTa4"/>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-secondary-container/20 text-secondary text-[10px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded">E-Learning Platform</span>
+</div>
+<h3 class="font-h2 text-h2 group-hover:text-secondary transition-colors">ILFA Learning Academy</h3>
+<p class="text-body-md text-on-surface-variant">A robust, scalable online learning portal designed for accessible local education.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Packages -->
+<section class="py-xl bg-primary-container text-white px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-lg">
+<h2 class="font-h1 text-h1 text-white">Simple, Transparent Pricing</h2>
+<p class="text-primary-fixed/70 text-body-md">No hidden costs. Just high-quality results for your budget.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-center">
+<!-- Starter -->
+<div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+<h3 class="font-h2 text-h2 mb-4">Starter</h3>
+<div class="mb-6">
+<span class="text-4xl font-bold">R1,500</span>
+<span class="text-primary-fixed/60">/once off</span>
+</div>
+<ul class="space-y-4 mb-8 text-primary-fixed/80">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Logo Design (3 Concepts)</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Business Card Design</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Social Media Banner</li>
+</ul>
+<button class="w-full py-3 border border-white/20 rounded-lg font-bold hover:bg-white/10 transition-colors">Get Started</button>
+</div>
+<!-- Business Anchor -->
+<div class="bg-white p-8 rounded-2xl shadow-2xl relative transform lg:scale-110 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</div>
+<h3 class="font-h2 text-h2 mb-4 text-primary">Business</h3>
+<div class="mb-6 text-primary">
+<span class="text-4xl font-bold">R3,000</span>
+<span class="text-on-surface-variant">/once off</span>
+</div>
+<ul class="space-y-4 mb-8 text-on-surface-variant">
+<li class="flex items-center gap-2 font-semibold text-primary"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Professional 1-Page Website</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Professional Logo Kit</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Google Maps Setup</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> 1 Year Email Hosting</li>
+</ul>
+<button class="w-full py-4 bg-primary-container text-white rounded-lg font-bold hover:shadow-lg active:scale-95 transition-all">Select Package</button>
+</div>
+<!-- Advanced -->
+<div class="bg-white/5 border border-white/10 p-8 rounded-2xl">
+<h3 class="font-h2 text-h2 mb-4">Advanced</h3>
+<div class="mb-6">
+<span class="text-4xl font-bold">R7,500</span>
+<span class="text-primary-fixed/60">/once off</span>
+</div>
+<ul class="space-y-4 mb-8 text-primary-fixed/80">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Multi-page Website</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> E-Commerce Capabilities</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Brand Style Guide</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm" data-icon="check_circle">check_circle</span> Advanced Local SEO</li>
+</ul>
+<button class="w-full py-3 border border-white/20 rounded-lg font-bold hover:bg-white/10 transition-colors">Get Started</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-xl px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-lg">
+<h2 class="font-h1 text-h1 text-primary">How We Work</h2>
+<p class="text-body-md text-on-surface-variant">Simplified steps to your new brand identity.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg relative">
+<!-- Connector Line (Desktop Only) -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-outline-variant/30 -z-10"></div>
+<div class="flex flex-col items-center text-center space-y-4 bg-background px-4">
+<div class="w-16 h-16 rounded-full bg-white border-4 border-secondary flex items-center justify-center font-display text-h1 text-secondary">1</div>
+<h3 class="font-h2 text-h2 text-primary">Discovery</h3>
+<p class="text-body-md text-on-surface-variant max-w-xs">We meet (online or in Polokwane) to understand your business goals and target audience.</p>
+</div>
+<div class="flex flex-col items-center text-center space-y-4 bg-background px-4">
+<div class="w-16 h-16 rounded-full bg-white border-4 border-secondary flex items-center justify-center font-display text-h1 text-secondary">2</div>
+<h3 class="font-h2 text-h2 text-primary">Design</h3>
+<p class="text-body-md text-on-surface-variant max-w-xs">Our creative team develops concepts for your review, refining them until they're perfect.</p>
+</div>
+<div class="flex flex-col items-center text-center space-y-4 bg-background px-4">
+<div class="w-16 h-16 rounded-full bg-white border-4 border-secondary flex items-center justify-center font-display text-h1 text-secondary">3</div>
+<h3 class="font-h2 text-h2 text-primary">Launch</h3>
+<p class="text-body-md text-on-surface-variant max-w-xs">We go live! From printing business cards to launching your site, we handle it all.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-xl bg-surface-container px-6">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-h1 text-h1 text-primary text-center mb-lg">Common Questions</h2>
+<div class="space-y-4">
+<details class="bg-white rounded-xl tonal-layer overflow-hidden group" open="">
+<summary class="p-6 cursor-pointer font-bold text-primary flex justify-between items-center list-none">
+                        How long does a website take to build?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        Our Business Package websites are typically completed within 10-14 working days, provided all content and logos are ready.
+                    </div>
+</details>
+<details class="bg-white rounded-xl tonal-layer overflow-hidden group">
+<summary class="p-6 cursor-pointer font-bold text-primary flex justify-between items-center list-none">
+                        Do I own my logo and domain?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        Yes, 100%. Once final payment is made, all rights and source files belong to you. We just help you build and maintain them.
+                    </div>
+</details>
+<details class="bg-white rounded-xl tonal-layer overflow-hidden group">
+<summary class="p-6 cursor-pointer font-bold text-primary flex justify-between items-center list-none">
+                        Can we meet in person in Polokwane?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        Absolutely! We love supporting local businesses. We can arrange a coffee meeting in Polokwane Central, Bendor, or Savannah Mall to discuss your project.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-xl px-6">
+<div class="max-w-7xl mx-auto bg-gradient-to-br from-secondary-container to-surface-container-highest p-12 rounded-[2rem] text-center relative overflow-hidden">
+<div class="relative z-10 space-y-md">
+<h2 class="font-display text-display text-primary">Ready to grow your local business?</h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Get a <strong>free design concept</strong> for your brand. No commitment required, just a chance to see how we can transform your business identity.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-4 pt-6">
+<input class="w-full md:w-80 px-6 py-4 rounded-xl border-none focus:ring-2 focus:ring-secondary text-primary" placeholder="Your Email Address" type="email"/>
+<button class="w-full md:w-auto bg-primary-container text-white px-8 py-4 rounded-xl font-bold hover:shadow-xl active:scale-95 transition-all">Get Free Concept</button>
+</div>
+</div>
+<!-- Abstract Graphic Background -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col items-center gap-6 px-6 text-center max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-600 dark:text-emerald-400" data-icon="storefront">storefront</span>
+<span class="font-bold text-slate-900 dark:text-slate-50">LMT Solutions</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">WhatsApp</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-50 transition-colors underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+</div>
+<p class="font-['Plus_Jakarta_Sans'] text-xs text-slate-500 dark:text-slate-400">
+                © 2024 LMT Solutions. Creative Excellence in Polokwane.
+            </p>
+</div>
+</footer>
+</body></html>

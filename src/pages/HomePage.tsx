@@ -1,5 +1,8 @@
 import { Button } from "../components/Button";
 import { Section } from "../components/Section";
+import occreamedCompanyProfile from "../assets/portfolio/graphic-design/occreamed-company-profile.png";
+import hairhubDesktop from "../assets/portfolio/web/hairhub/desktop-preview.png";
+import ilfaDesktop from "../assets/portfolio/web/ilfa/desktop-preview.png";
 
 const services = [
   {
@@ -24,23 +27,23 @@ const services = [
 
 const pricing = [
   {
-    name: "Starter",
+    name: "Starter Website Package",
     price: "R1,500",
-    summary: "A focused landing page for a simple online presence.",
-    items: ["1 page layout", "Mobile responsive", "Basic SEO structure"],
+    summary: "A compact website package for getting a business online clearly.",
+    items: ["3-page website", "No contact form", "Google Business Profile setup included"],
   },
   {
-    name: "Business",
+    name: "Business Website Package",
     price: "R3,000",
-    summary: "A multi-section site for businesses with more to explain.",
-    items: ["Up to 5 pages", "Service showcases", "WhatsApp-ready CTA"],
+    summary: "A practical website package for businesses that need more structure.",
+    items: ["Up to 5 pages", "Contact form included", "WhatsApp integration included"],
     featured: true,
   },
   {
-    name: "Advanced",
+    name: "Advanced Website Package",
     price: "R5,000",
-    summary: "A larger website foundation for a more complete digital presence.",
-    items: ["Expanded structure", "Custom page layouts", "Launch support"],
+    summary: "A more advanced website build with added customization based on business needs.",
+    items: ["Advanced build", "More customization", "Additional functionality by scope"],
   },
 ];
 
@@ -52,16 +55,64 @@ const process = [
 
 const faqs = [
   {
-    question: "Can I start with only a logo or one-page website?",
-    answer: "Yes. The first version can stay focused and grow later as the business needs more pages or assets.",
+    question: "Can I start with only a logo or one page?",
+    answer:
+      "Yes. You can start small with only what your business needs now, then add more pages, designs, or branding materials later.",
   },
   {
-    question: "Will the first version include backend features?",
-    answer: "No. This milestone is a public marketing website only, with simple links for contact actions.",
+    question: "Will my website include backend features?",
+    answer:
+      "It depends on the package or custom project scope you choose. Some websites are simple information pages, while others can include forms, email setup, WhatsApp integration, or additional functionality.",
   },
   {
-    question: "Can the design be refined after this build?",
-    answer: "Yes. The first build follows the Stitch design closely, then refinements can happen in smaller slices.",
+    question: "Can you refine the design after the first version?",
+    answer:
+      "Yes. We allow design refinements after the first version so the final result matches your business, brand, and goals more closely.",
+  },
+];
+
+const featuredProjects = [
+  {
+    title: "HairHub",
+    category: "Marketplace MVP",
+    description:
+      "A booking marketplace MVP for discovering and booking hair professionals by area, service, and availability.",
+    image: hairhubDesktop,
+    alt: "Desktop preview of the HairHub booking marketplace website",
+  },
+  {
+    title: "Indermark Football League Association",
+    category: "Nonprofit sports website",
+    description:
+      "A nonprofit football league association website for mission, programs, league information, news, and contact pathways.",
+    image: ilfaDesktop,
+    alt: "Desktop preview of the Indermark Football League Association website",
+  },
+  {
+    title: "Occreamed Medical Practice - Company Profile Design",
+    category: "Graphic Design",
+    description:
+      "A professional company profile presenting healthcare services, business information, and brand communication.",
+    image: occreamedCompanyProfile,
+    alt: "Occreamed Medical Practice company profile design",
+  },
+];
+
+const homepageTestimonials = [
+  {
+    quote:
+      "LMT Solutions delivered professional branded materials that helped present our medical practice clearly and professionally.",
+    author: "Occreamed Medical Practice",
+  },
+  {
+    quote:
+      "LMT Solutions helped bring the HairHub marketplace vision to life with a clean, professional website experience that makes it easier for customers to discover and book hair professionals.",
+    author: "HairHub Team",
+  },
+  {
+    quote:
+      "The menu design made our kota options clear, bold, and easy for customers to read. We were happy with the final design.",
+    author: "Marry's Kota & Chips",
   },
 ];
 
@@ -160,22 +211,50 @@ export function HomePage() {
             <h2 className="text-h1 text-primary">Practical visuals for real business needs.</h2>
           </div>
           <p className="text-body-lg text-on-surface-variant">
-            Future work pages can show confirmed projects and approved case studies. This first
-            slice keeps the homepage honest while preserving the Stitch portfolio rhythm.
+            Selected website and graphic design work created for real businesses and organizations.
+            The full portfolio is available on the work page.
           </p>
         </div>
-        <div className="mt-lg grid gap-md md:grid-cols-2">
-          {["Brand identity systems", "Website interface concepts"].map((title) => (
-            <article key={title} className="tonal-layer overflow-hidden rounded-xl bg-white">
-              <div className="hero-visual-grid aspect-[16/10]" />
+        <div className="mt-lg grid gap-md md:grid-cols-3">
+          {featuredProjects.map((project) => (
+            <article key={project.title} className="tonal-layer overflow-hidden rounded-xl bg-white">
+              <div className="flex aspect-[16/10] items-center bg-surface-container-low p-3">
+                <img
+                  src={project.image}
+                  alt={project.alt}
+                  className="mx-auto h-full w-full rounded-lg object-contain"
+                />
+              </div>
               <div className="p-md">
-                <p className="text-xs font-bold uppercase tracking-normal text-secondary">Preview</p>
-                <h3 className="mt-2 text-h2 text-primary">{title}</h3>
-                <p className="mt-2 text-body-md text-on-surface-variant">
-                  Replace this with approved project content in the dedicated work slice.
+                <p className="text-xs font-bold uppercase tracking-normal text-secondary">
+                  {project.category}
                 </p>
+                <h3 className="mt-2 text-h2 text-primary">{project.title}</h3>
+                <p className="mt-2 text-body-md text-on-surface-variant">{project.description}</p>
               </div>
             </article>
+          ))}
+        </div>
+        <div className="mt-8 flex justify-center">
+          <Button href="/work" variant="secondary">
+            View Full Portfolio
+          </Button>
+        </div>
+      </Section>
+
+      <Section className="bg-surface-container-low">
+        <div className="mb-lg text-center">
+          <p className="mb-3 text-label-sm uppercase text-secondary">Testimonials</p>
+          <h2 className="text-h1 text-primary">Client feedback</h2>
+        </div>
+        <div className="grid gap-md md:grid-cols-3">
+          {homepageTestimonials.map((testimonial) => (
+            <figure key={testimonial.author} className="rounded-xl bg-white p-md tonal-layer">
+              <blockquote className="text-body-md text-on-surface-variant">
+                "{testimonial.quote}"
+              </blockquote>
+              <figcaption className="mt-4 text-label-sm text-primary">{testimonial.author}</figcaption>
+            </figure>
           ))}
         </div>
       </Section>

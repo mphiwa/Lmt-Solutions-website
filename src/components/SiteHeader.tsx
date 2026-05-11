@@ -6,14 +6,19 @@ const navItems = [
   { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Contact", href: "/contact" },
 ];
 
-export function SiteHeader() {
+type SiteHeaderProps = {
+  currentPath: string;
+};
+
+export function SiteHeader({ currentPath }: SiteHeaderProps) {
   return (
     <header className="fixed top-0 z-50 w-full border-b border-slate-200/60 bg-white/90 shadow-sm backdrop-blur-md">
       <div className="mx-auto flex max-w-container items-center justify-between gap-4 px-6 py-3">
         <a className="flex min-w-0 items-center gap-3" href="/" aria-label="LMT Solutions home">
-          <img src={logoUrl} alt="" className="h-10 w-10 shrink-0 rounded-full object-contain" />
+          <img src={logoUrl} alt="" className="-my-2 h-14 w-14 shrink-0 rounded-full object-contain" />
           <span className="truncate text-lg font-extrabold tracking-normal text-slate-900">
             LMT Solutions
           </span>
@@ -24,8 +29,9 @@ export function SiteHeader() {
             <a
               key={item.label}
               href={item.href}
+              aria-current={currentPath === item.href ? "page" : undefined}
               className={`text-sm font-semibold tracking-normal transition-colors ${
-                item.label === "Home" ? "text-secondary" : "text-slate-600 hover:text-secondary"
+                currentPath === item.href ? "text-secondary" : "text-slate-600 hover:text-secondary"
               }`}
             >
               {item.label}
